@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101510" />
+    <title>Neon Snake — Global Leaderboard</title>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar"><a class="brand" href="#">SNAKE<span>CLUB</span></a><div id="session-status" class="session-status">Not signed in</div></header>
+      <main>
+        <section class="intro"><p class="eyebrow">A tiny game with a global scoreboard</p><h1>One more <span>run.</span></h1><p>Eat, grow, and see where you land. Sign in to save your score.</p></section>
+        <div class="layout">
+          <section class="panel game-panel">
+            <div class="panel-heading"><div><p class="eyebrow">ARCADE / 01</p><h2>Neon Snake</h2></div><div class="score-chip">SCORE <strong id="score">0</strong></div></div>
+            <div class="canvas-wrap"><canvas id="game" width="400" height="400" aria-label="Snake game board"></canvas><div id="game-overlay" class="game-overlay"><span class="overlay-icon">↗</span><strong>Ready when you are</strong><span>Use arrow keys or WASD to move</span><button id="start-button" class="button button-bright">Start game</button></div></div>
+            <div class="game-footer"><span>↑ ↓ ← → or W A S D</span><span>SPACE to pause</span><button id="restart-button" class="text-button">Restart ↗</button></div>
+            <p id="game-message" class="game-message" aria-live="polite"></p>
+          </section>
+          <aside class="side-column">
+            <section class="panel auth-panel"><div class="panel-heading"><div><p class="eyebrow">PLAYER ACCESS</p><h2>Your account</h2></div><span class="status-dot"></span></div>
+              <div id="auth-forms"><form id="auth-form"><label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com" required /><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" minlength="6" placeholder="At least 6 characters" required /><label for="display-name">Player name <span class="optional">for sign up</span></label><input id="display-name" type="text" maxlength="24" placeholder="Your leaderboard name" /><div class="auth-actions"><button class="button button-bright" id="submit-auth" type="submit">Sign in</button><button class="button button-quiet" id="toggle-auth" type="button">Create account</button></div></form><p id="auth-message" class="message" aria-live="polite"></p></div>
+              <div id="signed-in" class="signed-in" hidden><p>Signed in as</p><strong id="user-label"></strong><button id="sign-out" class="button button-quiet" type="button">Sign out</button></div>
+            </section>
+            <section class="panel leaderboard-panel"><div class="panel-heading"><div><p class="eyebrow">ALL-TIME / GLOBAL</p><h2>Leaderboard</h2></div><button id="refresh-board" class="icon-button" aria-label="Refresh leaderboard" title="Refresh">↻</button></div><ol id="leaderboard" class="leaderboard"><li class="empty-row">Loading scores…</li></ol><p class="board-note">Your best run earns a spot. Play again to beat it.</p></section>
+            <p class="stack-note"><span>BUILT WITH</span> GitHub <i>·</i> Vercel <i>·</i> Supabase</p>
+          </aside>
+        </div>
+      </main>
+      <footer><span>NEON SNAKE / A LEARNING PROJECT</span><span>Made for friendly competition</span></footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
